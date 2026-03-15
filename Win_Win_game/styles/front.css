@@ -1,0 +1,374 @@
+.main{
+width: 100%;
+max-width: 400px;
+margin: 0 auto;
+overflow-x: hidden;
+}
+.upper_part{
+background-color: #05a595;
+width: 100%;
+height: 90px;
+color: white;
+font-family: Arial;
+font-size: 16px;
+border-radius: 4px;
+position: relative;
+}
+.balance{
+margin-bottom: 1px;
+padding-left: 10px;
+padding-top: 10px;
+height: 10px;
+width: auto;
+}
+.buttons{
+height: 30px;
+width: 180px;
+padding-top: 20px;
+padding-left: 10px;
+}
+.recharge:hover{
+background-color: rgb(5, 5, 138);
+color: white;
+}
+.recharge:active{
+opacity: 0.5;
+}
+.recharge{
+background-color: rgb(6, 6, 239);
+color: white;
+width: 90px;
+height: 30px;
+border-radius: 5px;
+border: none;
+transition: background-color 0.15s, color 0.15s;
+}
+.trend:hover{
+background-color: rgb(129, 129, 129);
+color: white;
+}
+.trend:active{
+opacity: .5;
+}
+.trend{
+width: 60px;
+height: 30px;
+border-radius: 5px;
+color: rgb(105, 107, 107);
+border: none;
+}
+.refresh{
+height: 15px;
+width: 15px;
+border-radius: 8px;
+position: absolute;
+right: 15px;
+top: 15px;
+}
+.trophy{
+width: 30px;
+height: auto;
+}
+.Bcone{
+margin-left: 40%;
+margin-top: 15px;
+}
+.line{
+width: 100%;
+height: 2px;
+background-color: #05a595;
+margin-top: 8px;
+margin-bottom: 7px;
+}
+.period{
+height: 20px;
+font-variant-numeric: arial;
+margin-bottom: 10px;
+}
+.number{
+width: 150px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 400;
+margin-left: 5px;
+margin-bottom: 25px;
+font-size: 26px;
+}
+.date-display,.counter{
+font-size: 25px;
+}
+.countdown{
+float: right;
+margin-right: 15px;
+font-size: 17px;
+}
+#timer{
+float: right;
+margin-right: 15px;
+font-size: 27px;
+font-weight: 260px;
+}
+.g{
+width: 90px;
+height: 35px;
+background-color: rgb(17, 170, 17);
+color: white;
+border: none;
+border-radius: 4px;
+}
+.g:hover{
+background-color: rgb(70, 139, 80);
+color: white;
+}
+.g:active{
+opacity: 0.5;
+}
+.v{
+width: 90px;
+height: 35px;
+background-color: rgb(174, 20, 205);
+color: white;
+border: none;
+border-radius: 4px;
+}
+.v:hover{
+background-color: rgb(192, 138, 191);
+color: white;
+}
+.v:active{
+opacity: 0.5;
+}
+.r{
+width: 90px;
+height: 35px;
+background-color: rgb(237, 32, 32);
+color: white;
+border: none;
+border-radius: 4px;
+}
+.r:hover{
+background-color: rgb(195, 69, 44);
+color: white;
+}
+.r:active{
+opacity: 0.5;
+}
+.zero:hover{
+background-color: #075da3;
+color: white;
+}
+.zero:active{
+opacity: 0.4;
+}
+.green{
+margin-right: 8%;
+}
+.red{
+margin-left: 8%;
+}
+.threebutton{
+margin-top: 20px;
+text-align: center;
+}
+.zero{
+width: 15%;
+height: 32px;
+background-color: #2196F3;
+border: none;
+color: white;
+border-radius: 4px;
+}
+.gap{
+margin-right: 1%;
+margin-left: 1%;
+}
+.position{
+text-align: center;
+}
+.trophy2{
+width: 40px;
+height: auto;
+}
+.record{
+text-align: center;
+margin-top: 5px;
+}
+.p{
+margin-left: 5%;
+margin-right: 5%;
+}
+.dryline{
+width: 100%;
+height: 2px;
+background-color: #e0e0e0;
+margin-top: 8px;
+margin-bottom: 7px;
+}
+.periodnumber{
+margin-left: 2%;
+font-size: 14px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 800;
+}
+.pricenumber{
+margin-left: 5%;
+font-family: Arial;
+font-weight: 600;
+font-size: 15px;
+}
+.singlenumber{
+margin-left: 10%;
+color: green;
+font-weight: 600;
+}
+.color1{
+margin-left: 8%;
+display: inline-block;
+background-color: green;
+width: 14px;
+height: 14px;
+border-radius: 50%;
+}
+.color2{
+background-color: violet;
+display: inline-block;
+width: 14px;
+height: 14px;
+border-radius: 50%;
+}
+.color{
+margin-left: 12%;
+background-color: green;
+display: inline-block;
+width: 14px;
+height: 14px;
+border-radius: 50%;
+}
+.colorred{
+margin-left: 12%;
+background-color: red;
+display: inline-block;
+width: 14px;
+height: 14px;
+border-radius: 50%;
+}
+.redsinglenumber{
+margin-left: 10%;
+color: red;
+font-weight: 600;
+}
+.colorredviolet{
+margin-left: 8%;
+background-color: red;
+display: inline-block;
+width: 14px;
+height: 14px;
+border-radius: 50%;
+}
+.onetoten{
+margin-left: 45%;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 500;
+font-size: 15px;
+}
+.arrow{
+margin-left: 5%;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.recordphoto{
+width: 20px;
+height: 20px;
+}
+.myrecord{
+text-align: center;
+margin-top: 2px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 14px;
+font-weight: 500;
+}
+.lastnum{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+margin-left: 2%;
+}
+.success{
+color: rgb(65, 172, 65);
+margin-left: 5%;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+}
+.profit{
+color: rgb(65, 172, 65);
+margin-left: 5%;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+}
+.down-arrow{
+display: inline-block;
+transform: rotate(90deg);
+font-family: Arial, Helvetica, sans-serif;
+font-size: 18px;
+float: right;
+margin-right: 5%;
+font-weight: 500;
+}
+.lastline{
+width: 100%;
+height: 2px;
+background-color: #e8e7e7;
+margin-top: 8px;
+margin-bottom: 7px;
+}
+.lastnumloss{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+margin-left: 2%;
+}
+.profitloss{
+color: rgb(201, 11, 11);
+margin-left: 5%;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+}
+.successloss{
+color: rgb(201, 11, 11);
+margin-left: 5%;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+}
+.down-arrowloss{
+display: inline-block;
+transform: rotate(90deg);
+font-family: Arial, Helvetica, sans-serif;
+font-size: 18px;
+float: right;
+margin-right: 5%;
+font-weight: 500;
+}
+.lastphoto{
+width: 25px;
+height: 25px;
+}
+.profilephoto{
+width: 30px;
+height: 30px;
+}
+.lasttbar,.lastbar{
+display: flex;
+justify-content: space-around;
+text-align: center;
+}
+.lasttbar p,.lastbar p{
+display: flex;
+justify-content: space-between;
+width: 100%;
+margin: 0;
+padding: 0 10px;
+}
+.homeword,.searchword,.winword,.profileword{
+font-family: Arial, Helvetica, sans-serif;
+font-weight: bold;
+font-size: 12px;
+}
+.winword{
+color: rgb(36, 203, 203);
+}
